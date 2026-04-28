@@ -1,0 +1,13 @@
+pandas
+numpy
+xgboost
+prophet
+statsmodels
+scikit-learn
+optuna
+matplotlib
+seaborn
+tensorflow
+streamlit
+fastapi
+uvicorn
